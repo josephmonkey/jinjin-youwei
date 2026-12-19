@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "note": "可配置初值（非定稿）。修改份量或营养基准不影响界面与计算逻辑；上线前请复核份量和营养依据。",
+  "rice": {
+    "defaultLevel": "medium",
+    "unit": "g",
+    "nutritionBasisAmount": 100,
+    "source": "估算（参考《中国食物成分表》蒸白米饭均值）",
+    "isEstimated": true,
+    "per100": {
+      "kcal": 116,
+      "protein": 2.6,
+      "carb": 25.9,
+      "fat": 0.3,
+      "sodium": 2
+    },
+    "levels": [
+      { "key": "none", "label": "不计入", "amount": 0 },
+      { "key": "small", "label": "少量", "amount": 150 },
+      { "key": "medium", "label": "适量", "amount": 300 },
+      { "key": "large", "label": "较多", "amount": 450 }
+    ]
+  },
+  "veggieOilSalt": {
+    "defaultEnabled": true,
+    "label": "蔬菜和油盐",
+    "components": [
+      {
+        "key": "vegetable",
+        "name": "家常蔬菜",
+        "amount": 400,
+        "unit": "g",
+        "nutritionBasisAmount": 100,
+        "source": "复用本地日常食物基准（西兰花/深绿叶菜，估算）",
+        "isEstimated": true,
+        "per100": {
+          "energy_kj": 151,
+          "protein": 3.5,
+          "carb": 4.3,
+          "fat": 0.5,
+          "sodium": 25
+        }
+      },
+      {
+        "key": "oil",
+        "name": "烹调油",
+        "amount": 25,
+        "unit": "g",
+        "nutritionBasisAmount": 100,
+        "source": "估算（参考《中国食物成分表》植物烹调油）",
+        "isEstimated": true,
+        "per100": {
+          "kcal": 899,
+          "protein": 0,
+          "carb": 0,
+          "fat": 99.9,
+          "sodium": 0
+        }
+      },
+      {
+        "key": "salt",
+        "name": "食盐",
+        "amount": 3,
+        "unit": "g",
+        "nutritionBasisAmount": 100,
+        "source": "估算（精制食盐按含钠 393mg/g 折算，家常调味按 ±15% 波动区间计）",
+        "isEstimated": true,
+        "sodiumVarianceRatio": 0.15,
+        "per100": {
+          "kcal": 0,
+          "protein": 0,
+          "carb": 0,
+          "fat": 0,
+          "sodium": 39300
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,2634 @@
+[
+  {
+    "id": "sam-whiteleg-shrimp-2000g",
+    "meta": {
+      "source_images": [
+        "IMG_8581.JPG",
+        "IMG_8582.PNG",
+        "IMG_8583.PNG"
+      ],
+      "needs_review": false,
+      "review_reasons": [],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "山姆",
+      "product_name": "Member's Mark 生冷冻南美白对虾",
+      "price_cny": 159.9,
+      "promo_note": null,
+      "package_net_amount": 2000,
+      "package_net_unit": "g",
+      "package_spec_raw": "2千克；每千克约含31–40只虾",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 418,
+      "protein_g": 22.6,
+      "carb_g": 0,
+      "fat_g": 0.9,
+      "saturated_fat_g": 0.2,
+      "trans_fat_g": null,
+      "sugar_g": 0,
+      "sodium_mg": 162,
+      "fiber_g": null,
+      "calcium_mg": null,
+      "ingredients_raw": "南美白对虾（凡纳（滨）对虾 Litopenaeus vannamei）",
+      "form_tags": [
+        "冷冻",
+        "整虾",
+        "IQF单冻"
+      ],
+      "price_type": "member",
+      "regular_price_cny": 159.9,
+      "membership_required": true
+    },
+    "enriched": {
+      "category": "正餐蛋白",
+      "edible_yield": 0.55,
+      "default_serving_label": "1份(150g)",
+      "default_serving_amount": 150,
+      "has_added_sugar": false,
+      "risk_tags": [
+        "高嘌呤"
+      ],
+      "nutrition_basis": "edible",
+      "processing_level": 1,
+      "prep_effort": "cook"
+    }
+  },
+  {
+    "id": "sam-norway-salmon-1000g",
+    "meta": {
+      "source_images": [
+        "IMG_8584.JPG",
+        "IMG_8585.PNG",
+        "IMG_8586.PNG"
+      ],
+      "needs_review": false,
+      "review_reasons": [],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "山姆",
+      "product_name": "Hofseth 挪威进口 三文鱼(大西洋鲑鱼)冷冻鱼块",
+      "price_cny": 175,
+      "promo_note": null,
+      "package_net_amount": 1000,
+      "package_net_unit": "g",
+      "package_spec_raw": "1千克；125gX8",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 876,
+      "protein_g": 20.2,
+      "carb_g": 0,
+      "fat_g": 14.4,
+      "saturated_fat_g": null,
+      "trans_fat_g": null,
+      "sugar_g": null,
+      "sodium_mg": 46,
+      "fiber_g": null,
+      "calcium_mg": null,
+      "ingredients_raw": "大西洋鲑(Salmo salar)100%",
+      "form_tags": [
+        "冷冻",
+        "鱼块",
+        "可能残留细小鱼刺和鱼鳞"
+      ],
+      "price_type": "member",
+      "regular_price_cny": 175,
+      "membership_required": true
+    },
+    "enriched": {
+      "category": "正餐蛋白",
+      "edible_yield": 0.95,
+      "default_serving_label": "1块",
+      "default_serving_amount": 125,
+      "has_added_sugar": false,
+      "risk_tags": [],
+      "nutrition_basis": "as_sold",
+      "processing_level": 1,
+      "prep_effort": "cook"
+    }
+  },
+  {
+    "id": "sam-shrimp-meat-plain-908g",
+    "meta": {
+      "source_images": [
+        "IMG_8587.PNG",
+        "IMG_8588.PNG"
+      ],
+      "needs_review": false,
+      "review_reasons": [],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "山姆",
+      "product_name": "生冷冻大虾仁",
+      "price_cny": 99.9,
+      "promo_note": null,
+      "package_net_amount": 908,
+      "package_net_unit": "g",
+      "package_spec_raw": "908克；31–40只/磅",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 315,
+      "protein_g": 17.2,
+      "carb_g": 0,
+      "fat_g": 0.6,
+      "saturated_fat_g": 0.2,
+      "trans_fat_g": null,
+      "sugar_g": 0,
+      "sodium_mg": 246,
+      "fiber_g": null,
+      "calcium_mg": null,
+      "ingredients_raw": "南美白对虾(≥99%)、水、食用盐",
+      "form_tags": [
+        "冷冻",
+        "去头",
+        "去尾",
+        "去壳",
+        "去虾线",
+        "IQF速冻"
+      ],
+      "price_type": "member",
+      "regular_price_cny": 99.9,
+      "membership_required": true
+    },
+    "enriched": {
+      "category": "正餐蛋白",
+      "edible_yield": 0.95,
+      "default_serving_label": "1份(150g)",
+      "default_serving_amount": 150,
+      "has_added_sugar": false,
+      "risk_tags": [
+        "高嘌呤"
+      ],
+      "nutrition_basis": "as_sold",
+      "processing_level": 1,
+      "prep_effort": "cook"
+    }
+  },
+  {
+    "id": "sam-mm-shrimp-meat-908g",
+    "meta": {
+      "source_images": [
+        "IMG_8589.PNG",
+        "IMG_8590.PNG",
+        "IMG_8591.PNG"
+      ],
+      "needs_review": false,
+      "review_reasons": [],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "山姆",
+      "product_name": "Member's Mark 生冷冻大虾仁",
+      "price_cny": 99.9,
+      "promo_note": null,
+      "package_net_amount": 908,
+      "package_net_unit": "g",
+      "package_spec_raw": "908克；每454克（1磅）约含有31–40只虾仁",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 298,
+      "protein_g": 16.2,
+      "carb_g": 0,
+      "fat_g": 0.6,
+      "saturated_fat_g": 0.2,
+      "trans_fat_g": null,
+      "sugar_g": 0,
+      "sodium_mg": 312,
+      "fiber_g": null,
+      "calcium_mg": null,
+      "ingredients_raw": "南美白对虾(凡纳(滨)对虾Litopenoeus vannamei) >99%, 食用盐",
+      "form_tags": [
+        "冷冻",
+        "去头",
+        "去尾",
+        "去壳",
+        "去虾线",
+        "IQF单冻"
+      ],
+      "price_type": "member",
+      "regular_price_cny": 99.9,
+      "membership_required": true
+    },
+    "enriched": {
+      "category": "正餐蛋白",
+      "edible_yield": 0.95,
+      "default_serving_label": "1份(150g)",
+      "default_serving_amount": 150,
+      "has_added_sugar": false,
+      "risk_tags": [
+        "高嘌呤"
+      ],
+      "nutrition_basis": "as_sold",
+      "processing_level": 1,
+      "prep_effort": "cook"
+    }
+  },
+  {
+    "id": "sam-alaska-pollock-1500g",
+    "meta": {
+      "source_images": [
+        "IMG_8592.PNG",
+        "IMG_8593.PNG"
+      ],
+      "needs_review": false,
+      "review_reasons": [],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "山姆",
+      "product_name": "阿拉斯加狭鳕鱼颈背肉",
+      "price_cny": 109.9,
+      "promo_note": null,
+      "package_net_amount": 1500,
+      "package_net_unit": "g",
+      "package_spec_raw": "1.5kg/袋",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 318,
+      "protein_g": 16.1,
+      "carb_g": 0,
+      "fat_g": 1,
+      "saturated_fat_g": null,
+      "trans_fat_g": null,
+      "sugar_g": null,
+      "sodium_mg": 166,
+      "fiber_g": null,
+      "calcium_mg": null,
+      "ingredients_raw": "狭鳕鱼、食用盐",
+      "form_tags": [
+        "冷冻",
+        "去骨",
+        "去皮",
+        "真空包装",
+        "野生捕捞"
+      ],
+      "price_type": "member",
+      "regular_price_cny": 109.9,
+      "membership_required": true
+    },
+    "enriched": {
+      "category": "正餐蛋白",
+      "edible_yield": 0.95,
+      "default_serving_label": "1份(150g)",
+      "default_serving_amount": 150,
+      "has_added_sugar": false,
+      "risk_tags": [],
+      "nutrition_basis": "as_sold",
+      "processing_level": 1,
+      "prep_effort": "cook"
+    }
+  },
+  {
+    "id": "xiaoxiang-thai-shrimp-200g",
+    "meta": {
+      "source_images": [
+        "IMG_8606.PNG",
+        "IMG_8607.PNG"
+      ],
+      "needs_review": false,
+      "review_reasons": [],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "小象超市",
+      "product_name": "小象冷冻泰国南美白虾仁",
+      "price_cny": 21.8,
+      "promo_note": "会员价¥21.8/盒; 满169减15; 满129减10",
+      "package_net_amount": 200,
+      "package_net_unit": "g",
+      "package_spec_raw": "200g（13-17粒）",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 255,
+      "protein_g": 12.8,
+      "carb_g": 0,
+      "fat_g": 1,
+      "saturated_fat_g": 0.4,
+      "trans_fat_g": null,
+      "sugar_g": 0,
+      "sodium_mg": 69,
+      "fiber_g": null,
+      "calcium_mg": null,
+      "ingredients_raw": "南美白对虾（凡纳对虾、养殖）、饮用水、食用盐",
+      "form_tags": [
+        "冷冻",
+        "开背",
+        "去肠线",
+        "去壳"
+      ],
+      "price_type": "member",
+      "regular_price_cny": 21.8,
+      "membership_required": true
+    },
+    "enriched": {
+      "category": "正餐蛋白",
+      "edible_yield": 0.95,
+      "default_serving_label": "1盒",
+      "default_serving_amount": 200,
+      "has_added_sugar": false,
+      "risk_tags": [
+        "高嘌呤"
+      ],
+      "nutrition_basis": "as_sold",
+      "processing_level": 1,
+      "prep_effort": "cook"
+    }
+  },
+  {
+    "id": "xiaoxiang-black-cod-250g",
+    "meta": {
+      "source_images": [
+        "IMG_8608.PNG",
+        "IMG_8609.PNG"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "圆切鱼扒未明确是否带骨，食部系数按规范暂填1.0"
+      ],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "小象超市",
+      "product_name": "小象冷冻阿拉斯加黑鳕鱼扒",
+      "price_cny": 39.8,
+      "promo_note": "满169减15; 满129减10",
+      "package_net_amount": 250,
+      "package_net_unit": "g",
+      "package_spec_raw": "250g（2块装）",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 809,
+      "protein_g": 12.1,
+      "carb_g": 0,
+      "fat_g": 16.3,
+      "saturated_fat_g": null,
+      "trans_fat_g": null,
+      "sugar_g": null,
+      "sodium_mg": 67,
+      "fiber_g": null,
+      "calcium_mg": null,
+      "ingredients_raw": "阿拉斯加黑鳕鱼、饮用水、食用盐",
+      "form_tags": [
+        "冷冻",
+        "圆切",
+        "去尾段",
+        "独立包装",
+        "船冻"
+      ],
+      "price_type": "regular",
+      "regular_price_cny": 39.8,
+      "membership_required": false
+    },
+    "enriched": {
+      "category": "正餐蛋白",
+      "edible_yield": 1,
+      "default_serving_label": "1块",
+      "default_serving_amount": 125,
+      "has_added_sugar": false,
+      "risk_tags": [],
+      "nutrition_basis": "as_sold",
+      "processing_level": 1,
+      "prep_effort": "cook"
+    }
+  },
+  {
+    "id": "xiaoxiang-msc-cod-loin-200g",
+    "meta": {
+      "source_images": [
+        "IMG_8610.PNG",
+        "IMG_8611.PNG"
+      ],
+      "needs_review": false,
+      "review_reasons": [],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "小象超市",
+      "product_name": "【MSC认证】小象冷冻大西洋真鳕鱼颈背肉",
+      "price_cny": 38.5,
+      "promo_note": "满169减15; 满129减10",
+      "package_net_amount": 200,
+      "package_net_unit": "g",
+      "package_spec_raw": "200g（内含4袋）",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 401,
+      "protein_g": 22.3,
+      "carb_g": 0,
+      "fat_g": 0.6,
+      "saturated_fat_g": null,
+      "trans_fat_g": null,
+      "sugar_g": null,
+      "sodium_mg": 70,
+      "fiber_g": null,
+      "calcium_mg": null,
+      "ingredients_raw": "真鳕鱼、食用盐",
+      "form_tags": [
+        "冷冻",
+        "去皮",
+        "去骨去刺",
+        "独立包装"
+      ],
+      "price_type": "regular",
+      "regular_price_cny": 38.5,
+      "membership_required": false
+    },
+    "enriched": {
+      "category": "正餐蛋白",
+      "edible_yield": 0.95,
+      "default_serving_label": "1袋",
+      "default_serving_amount": 50,
+      "has_added_sugar": false,
+      "risk_tags": [],
+      "nutrition_basis": "as_sold",
+      "processing_level": 1,
+      "prep_effort": "cook"
+    }
+  },
+  {
+    "id": "xiaoxiang-mackerel-250g",
+    "meta": {
+      "source_images": [
+        "IMG_8612.PNG",
+        "IMG_8613.PNG"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "仅有营养表折叠预览，钠未显示，未见配料表",
+        "缺失核心字段: sodium_mg",
+        "缺少配料表，无法独立确认添加糖（按规范暂填 false）"
+      ],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "小象超市",
+      "product_name": "冷冻挪威青花鱼片",
+      "price_cny": 23.8,
+      "promo_note": "8.3折; 满169减15; 满129减10",
+      "package_net_amount": 250,
+      "package_net_unit": "g",
+      "package_spec_raw": "250g（2片装）",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 854,
+      "protein_g": 17.6,
+      "carb_g": 1.4,
+      "fat_g": 13.8,
+      "saturated_fat_g": 4.2,
+      "trans_fat_g": null,
+      "sugar_g": 0,
+      "sodium_mg": null,
+      "fiber_g": null,
+      "calcium_mg": null,
+      "ingredients_raw": null,
+      "form_tags": [
+        "冷冻",
+        "去头",
+        "去尾",
+        "去脏",
+        "去中骨",
+        "深海捕捞"
+      ],
+      "price_type": "promo",
+      "regular_price_cny": null,
+      "membership_required": false
+    },
+    "enriched": {
+      "category": "正餐蛋白",
+      "edible_yield": 0.95,
+      "default_serving_label": "1片",
+      "default_serving_amount": 125,
+      "has_added_sugar": "unknown",
+      "risk_tags": [],
+      "nutrition_basis": "as_sold",
+      "processing_level": 1,
+      "prep_effort": "cook"
+    }
+  },
+  {
+    "id": "xiaoxiang-cod-fillet-200g",
+    "meta": {
+      "source_images": [
+        "IMG_8614.PNG",
+        "IMG_8615.PNG",
+        "IMG_8616.PNG"
+      ],
+      "needs_review": false,
+      "review_reasons": [],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "小象超市",
+      "product_name": "小象冷冻去刺大西洋真鳕鱼柳",
+      "price_cny": 32.9,
+      "promo_note": "长期降价12月3日-1月31日(已省¥3); 满169减15; 满129减10",
+      "package_net_amount": 200,
+      "package_net_unit": "g",
+      "package_spec_raw": "200g",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 318,
+      "protein_g": 17.4,
+      "carb_g": 0,
+      "fat_g": 0.6,
+      "saturated_fat_g": null,
+      "trans_fat_g": null,
+      "sugar_g": null,
+      "sodium_mg": 101,
+      "fiber_g": null,
+      "calcium_mg": null,
+      "ingredients_raw": "真鳕鱼、食用盐",
+      "form_tags": [
+        "冷冻",
+        "去骨去刺",
+        "深海捕捞",
+        "船冻"
+      ],
+      "price_type": "promo",
+      "regular_price_cny": 35.9,
+      "membership_required": false
+    },
+    "enriched": {
+      "category": "正餐蛋白",
+      "edible_yield": 0.95,
+      "default_serving_label": "半盒",
+      "default_serving_amount": 100,
+      "has_added_sugar": false,
+      "risk_tags": [],
+      "nutrition_basis": "as_sold",
+      "processing_level": 1,
+      "prep_effort": "cook"
+    }
+  },
+  {
+    "id": "xiaoxiang-shrimp-patty-160g",
+    "meta": {
+      "source_images": [
+        "IMG_8617.PNG",
+        "IMG_8618.PNG"
+      ],
+      "needs_review": false,
+      "review_reasons": [],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "小象超市",
+      "product_name": "【虾肉含量≥95%】象大厨大颗粒鲜虾饼",
+      "price_cny": 18.9,
+      "promo_note": "满3件立享88折; 满3件预估单价¥16.64; 满169减15; 满129减10",
+      "package_net_amount": 160,
+      "package_net_unit": "g",
+      "package_spec_raw": "160g（4枚装）",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 345,
+      "protein_g": 18.8,
+      "carb_g": 1.5,
+      "fat_g": 0,
+      "saturated_fat_g": 0,
+      "trans_fat_g": null,
+      "sugar_g": 0,
+      "sodium_mg": 179,
+      "fiber_g": null,
+      "calcium_mg": null,
+      "ingredients_raw": "南美白对虾肉（≥95%）、马铃薯淀粉、鸡蛋清、猪油、白砂糖、鸡粉调味料、食用盐、复合调味料",
+      "form_tags": [
+        "冷冻",
+        "虾饼",
+        "手工捶打",
+        "无需解冻"
+      ],
+      "price_type": "regular",
+      "regular_price_cny": 18.9,
+      "membership_required": false
+    },
+    "enriched": {
+      "category": "正餐蛋白",
+      "edible_yield": 1,
+      "default_serving_label": "1枚",
+      "default_serving_amount": 40,
+      "has_added_sugar": true,
+      "risk_tags": [
+        "高嘌呤"
+      ],
+      "nutrition_basis": "as_sold",
+      "processing_level": 2,
+      "prep_effort": "quick"
+    }
+  },
+  {
+    "id": "xiaoxiang-duck-blood-315g",
+    "meta": {
+      "source_images": [
+        "IMG_8620.PNG",
+        "IMG_8621.PNG"
+      ],
+      "needs_review": false,
+      "review_reasons": [],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "小象超市",
+      "product_name": "【火锅季】象大厨牛奶嫩滑鸭血",
+      "price_cny": 5.5,
+      "promo_note": "任选2件9.9元; 满2件预估单价¥4.95; 满169减15; 满129减10",
+      "package_net_amount": 315,
+      "package_net_unit": "g",
+      "package_spec_raw": "315g",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 82,
+      "protein_g": 4.2,
+      "carb_g": 0.6,
+      "fat_g": 0,
+      "saturated_fat_g": 0,
+      "trans_fat_g": null,
+      "sugar_g": 0,
+      "sodium_mg": 275,
+      "fiber_g": null,
+      "calcium_mg": null,
+      "ingredients_raw": "饮用水、鸭血≥35%、纯牛奶≥8%、食用盐、味精、柠檬酸钠、氯化钙、改性大豆磷脂、D-异抗环血酸钠、瓜尔胶",
+      "form_tags": [
+        "常温",
+        "开袋即烹",
+        "纯牛奶≥8%"
+      ],
+      "price_type": "regular",
+      "regular_price_cny": 5.5,
+      "membership_required": false
+    },
+    "enriched": {
+      "category": "正餐蛋白",
+      "edible_yield": 1,
+      "default_serving_label": "1份(150g)",
+      "default_serving_amount": 150,
+      "has_added_sugar": false,
+      "risk_tags": [],
+      "nutrition_basis": "as_sold",
+      "processing_level": 2,
+      "prep_effort": "quick"
+    }
+  },
+  {
+    "id": "xiaoxiang-quinoa-chicken-500g",
+    "meta": {
+      "source_images": [
+        "IMG_8622.PNG",
+        "IMG_8623.PNG"
+      ],
+      "needs_review": false,
+      "review_reasons": [],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "小象超市",
+      "product_name": "象大厨双蛋白藜麦鸡排",
+      "price_cny": 16.8,
+      "promo_note": "会员价¥16.8; 满169减15; 满129减10",
+      "package_net_amount": 500,
+      "package_net_unit": "g",
+      "package_spec_raw": "500g",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 396,
+      "protein_g": 16.4,
+      "carb_g": 5.4,
+      "fat_g": 0.7,
+      "saturated_fat_g": 0.2,
+      "trans_fat_g": null,
+      "sugar_g": 0,
+      "sodium_mg": 502,
+      "fiber_g": null,
+      "calcium_mg": null,
+      "ingredients_raw": "鸡胸肉（≥72%）、饮用水、三色藜麦（≥2%）、淀粉、碳酸氢钠、植物油、食用盐、蒜粉、白洋葱粉、白砂糖、酵母抽提物",
+      "form_tags": [
+        "冷冻",
+        "整块鸡胸肉",
+        "三色藜麦",
+        "解冻烹饪"
+      ],
+      "price_type": "member",
+      "regular_price_cny": 16.8,
+      "membership_required": true
+    },
+    "enriched": {
+      "category": "正餐蛋白",
+      "edible_yield": 1,
+      "default_serving_label": "1份(150g)",
+      "default_serving_amount": 150,
+      "has_added_sugar": true,
+      "risk_tags": [],
+      "nutrition_basis": "as_sold",
+      "processing_level": 2,
+      "prep_effort": "quick"
+    }
+  },
+  {
+    "id": "xiaoxiang-blackpepper-thigh-200g",
+    "meta": {
+      "source_images": [
+        "IMG_8624.PNG",
+        "IMG_8625.PNG"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "鸡腿排未明确是否带骨，食部系数按规范暂填1.0"
+      ],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "小象超市",
+      "product_name": "象大厨法式香草黑椒鸡腿排",
+      "price_cny": 8.42,
+      "promo_note": "限时秒杀; 会员膨胀免费菜，可3元领取; 满169减15; 满129减10",
+      "package_net_amount": 200,
+      "package_net_unit": "g",
+      "package_spec_raw": "200g",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 705,
+      "protein_g": 14.3,
+      "carb_g": 1.9,
+      "fat_g": 11.6,
+      "saturated_fat_g": 1.8,
+      "trans_fat_g": null,
+      "sugar_g": 1.2,
+      "sodium_mg": 515,
+      "fiber_g": null,
+      "calcium_mg": null,
+      "ingredients_raw": "鸡腿肉≥80%、生活饮用水、黑椒腌制复合调味料≥4%（黑胡椒≥17%）、蒜香黄油味复合调味料、复配酸度调节剂（碳酸氢钠、柠檬酸钠、氧化淀粉、食用盐）、食品用香精、香辛料（含迷迭香）",
+      "form_tags": [
+        "冷藏",
+        "气调包装",
+        "香草腌制",
+        "开袋即烹"
+      ],
+      "price_type": "promo",
+      "regular_price_cny": null,
+      "membership_required": false
+    },
+    "enriched": {
+      "category": "正餐蛋白",
+      "edible_yield": 1,
+      "default_serving_label": "1盒",
+      "default_serving_amount": 200,
+      "has_added_sugar": false,
+      "risk_tags": [],
+      "nutrition_basis": "as_sold",
+      "processing_level": 3,
+      "prep_effort": "quick"
+    }
+  },
+  {
+    "id": "xiaoxiang-cheese-beef-patty-400g",
+    "meta": {
+      "source_images": [
+        "IMG_8626.PNG",
+        "IMG_8627.PNG"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "配料以牛肉(>89%)和奶酪(>7%)为主但碳水标示16.8g，建议核对原包装"
+      ],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "小象超市",
+      "product_name": "象大厨安格斯芝香牛肉饼",
+      "price_cny": 32.5,
+      "promo_note": "会员价¥32.5; 8.2折; 满169减15; 满129减10",
+      "package_net_amount": 400,
+      "package_net_unit": "g",
+      "package_spec_raw": "400g（100g*4片）",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 1191,
+      "protein_g": 15.5,
+      "carb_g": 16.8,
+      "fat_g": 17.4,
+      "saturated_fat_g": null,
+      "trans_fat_g": null,
+      "sugar_g": null,
+      "sodium_mg": 248,
+      "fiber_g": null,
+      "calcium_mg": null,
+      "ingredients_raw": "牛肉>89%、车达奶酪（干酪）>7%、饮用水、酿造酱油（含焦糖色）、洋葱粉、黑胡椒粉、食用盐",
+      "form_tags": [
+        "冷冻",
+        "牛肉饼",
+        "独立包装",
+        "含车达奶酪"
+      ],
+      "price_type": "promo",
+      "regular_price_cny": null,
+      "membership_required": true
+    },
+    "enriched": {
+      "category": "正餐蛋白",
+      "edible_yield": 1,
+      "default_serving_label": "1片",
+      "default_serving_amount": 100,
+      "has_added_sugar": false,
+      "risk_tags": [],
+      "nutrition_basis": "as_sold",
+      "processing_level": 2,
+      "prep_effort": "quick"
+    }
+  },
+  {
+    "id": "xiaoxiang-yueshengzhai-beef-200g",
+    "meta": {
+      "source_images": [
+        "IMG_8628.PNG",
+        "IMG_8629.PNG"
+      ],
+      "needs_review": false,
+      "review_reasons": [],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "小象超市",
+      "product_name": "月盛斋五香卤牛肉",
+      "price_cny": 23.9,
+      "promo_note": "满169减15; 满129减10",
+      "package_net_amount": 200,
+      "package_net_unit": "g",
+      "package_spec_raw": "200g",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 501,
+      "protein_g": 19.6,
+      "carb_g": 1.6,
+      "fat_g": 3.8,
+      "saturated_fat_g": null,
+      "trans_fat_g": null,
+      "sugar_g": null,
+      "sodium_mg": 789,
+      "fiber_g": null,
+      "calcium_mg": null,
+      "ingredients_raw": "牛肉、水、食用盐、食用玉米淀粉、酿造酱油（含焦糖色、山梨酸钾）、白砂糖、香辛料、三聚磷酸钠、焦磷酸钠、六偏磷酸钠、食用香精、明胶",
+      "form_tags": [
+        "冷藏",
+        "五香卤制",
+        "清真食品"
+      ],
+      "price_type": "regular",
+      "regular_price_cny": 23.9,
+      "membership_required": false
+    },
+    "enriched": {
+      "category": "正餐蛋白",
+      "edible_yield": 1,
+      "default_serving_label": "1袋",
+      "default_serving_amount": 200,
+      "has_added_sugar": true,
+      "risk_tags": [
+        "含防腐剂(山梨酸钾)"
+      ],
+      "nutrition_basis": "as_sold",
+      "processing_level": 3,
+      "prep_effort": "ready"
+    }
+  },
+  {
+    "id": "xiaoxiang-slow-braised-beef-500g",
+    "meta": {
+      "source_images": [
+        "IMG_8630.PNG",
+        "IMG_8631.PNG"
+      ],
+      "needs_review": false,
+      "review_reasons": [],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "小象超市",
+      "product_name": "象大厨整块轻盐慢卤牛肉",
+      "price_cny": 49.9,
+      "promo_note": "体验价¥49.9/袋; 首件减10元; 每单最多享1件; 满169减15; 满129减10",
+      "package_net_amount": 500,
+      "package_net_unit": "g",
+      "package_spec_raw": "500g",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 559,
+      "protein_g": 19.1,
+      "carb_g": 5.1,
+      "fat_g": 4,
+      "saturated_fat_g": null,
+      "trans_fat_g": null,
+      "sugar_g": null,
+      "sodium_mg": 650,
+      "fiber_g": null,
+      "calcium_mg": null,
+      "ingredients_raw": "牛肉、复合调味料、香辛料、香辛料调味品、酿造酱油（含焦糖色）、食用盐、绵白糖、复配水分保持剂（三聚磷酸钠、焦磷酸钠、六偏磷酸钠）、味精",
+      "form_tags": [
+        "冷藏",
+        "整块牛肉",
+        "低温慢卤"
+      ],
+      "price_type": "promo",
+      "regular_price_cny": null,
+      "membership_required": false
+    },
+    "enriched": {
+      "category": "正餐蛋白",
+      "edible_yield": 1,
+      "default_serving_label": "1份(150g)",
+      "default_serving_amount": 150,
+      "has_added_sugar": true,
+      "risk_tags": [],
+      "nutrition_basis": "as_sold",
+      "processing_level": 3,
+      "prep_effort": "ready"
+    }
+  },
+  {
+    "id": "xiaoxiang-pastrami-beef-100g",
+    "meta": {
+      "source_images": [
+        "IMG_8632.PNG",
+        "IMG_8633.PNG"
+      ],
+      "needs_review": false,
+      "review_reasons": [],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "小象超市",
+      "product_name": "象大厨帕斯雀牛肉片",
+      "price_cny": 13.9,
+      "promo_note": "满169减15; 满129减10",
+      "package_net_amount": 100,
+      "package_net_unit": "g",
+      "package_spec_raw": "100g",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 503,
+      "protein_g": 18,
+      "carb_g": 6.8,
+      "fat_g": 2.2,
+      "saturated_fat_g": 1,
+      "trans_fat_g": null,
+      "sugar_g": 0.8,
+      "sodium_mg": 632,
+      "fiber_g": null,
+      "calcium_mg": null,
+      "ingredients_raw": "牛肉（≥81%）、水、复合调味料、食用盐、黑胡椒、鸡蛋白粉、三聚磷酸钠、大豆蛋白",
+      "form_tags": [
+        "冷藏",
+        "整切无拼接",
+        "低温熟制",
+        "开袋即食"
+      ],
+      "price_type": "regular",
+      "regular_price_cny": 13.9,
+      "membership_required": false
+    },
+    "enriched": {
+      "category": "正餐蛋白",
+      "edible_yield": 1,
+      "default_serving_label": "1包",
+      "default_serving_amount": 100,
+      "has_added_sugar": false,
+      "risk_tags": [],
+      "nutrition_basis": "as_sold",
+      "processing_level": 3,
+      "prep_effort": "ready"
+    }
+  },
+  {
+    "id": "xiaoxiang-shrimp-paste-300g",
+    "meta": {
+      "source_images": [
+        "IMG_8634.PNG",
+        "IMG_8635.PNG"
+      ],
+      "needs_review": false,
+      "review_reasons": [],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "小象超市",
+      "product_name": "【虾肉含量≥95%】象大厨大颗粒鲜虾滑",
+      "price_cny": 25.9,
+      "promo_note": "8.2折; 满169减15; 满129减10",
+      "package_net_amount": 300,
+      "package_net_unit": "g",
+      "package_spec_raw": "150g*2袋",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 436,
+      "protein_g": 14.1,
+      "carb_g": 8.7,
+      "fat_g": 1.3,
+      "saturated_fat_g": 0.5,
+      "trans_fat_g": null,
+      "sugar_g": 0,
+      "sodium_mg": 344,
+      "fiber_g": null,
+      "calcium_mg": null,
+      "ingredients_raw": "南美白对虾≥95%、鸡蛋清、马铃薯淀粉、白砂糖、食用盐、复方保水剂（三聚磷酸钠、焦磷酸钠、六偏磷酸钠、磷酸氢二钾、焦磷酸二氢二钠）",
+      "form_tags": [
+        "冷冻",
+        "虾滑",
+        "含大颗虾粒",
+        "手工开背去虾线"
+      ],
+      "price_type": "promo",
+      "regular_price_cny": null,
+      "membership_required": false
+    },
+    "enriched": {
+      "category": "正餐蛋白",
+      "edible_yield": 1,
+      "default_serving_label": "1袋",
+      "default_serving_amount": 150,
+      "has_added_sugar": true,
+      "risk_tags": [
+        "高嘌呤"
+      ],
+      "nutrition_basis": "as_sold",
+      "processing_level": 2,
+      "prep_effort": "cook"
+    }
+  },
+  {
+    "id": "hema-grainfed-beef-patty-400g",
+    "meta": {
+      "source_images": [
+        "IMG_8636.PNG",
+        "IMG_8637.PNG"
+      ],
+      "needs_review": false,
+      "review_reasons": [],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "盒马",
+      "product_name": "进口原切谷饲牛肉饼",
+      "price_cny": 29.9,
+      "promo_note": null,
+      "package_net_amount": 400,
+      "package_net_unit": "g",
+      "package_spec_raw": "400g（4片装）",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 1215,
+      "protein_g": 18,
+      "carb_g": 10.4,
+      "fat_g": 19.8,
+      "saturated_fat_g": null,
+      "trans_fat_g": null,
+      "sugar_g": null,
+      "sodium_mg": 361,
+      "fiber_g": null,
+      "calcium_mg": null,
+      "ingredients_raw": "冷冻去骨牛精修前胸肉、食用盐",
+      "form_tags": [
+        "冷冻",
+        "牛肉饼",
+        "谷饲",
+        "肥瘦比2:8"
+      ],
+      "price_type": "regular",
+      "regular_price_cny": 29.9,
+      "membership_required": false
+    },
+    "enriched": {
+      "category": "正餐蛋白",
+      "edible_yield": 1,
+      "default_serving_label": "1片",
+      "default_serving_amount": 100,
+      "has_added_sugar": false,
+      "risk_tags": [],
+      "nutrition_basis": "as_sold",
+      "processing_level": 1,
+      "prep_effort": "quick"
+    }
+  },
+  {
+    "id": "hema-shrimp-meat-150g",
+    "meta": {
+      "source_images": [
+        "IMG_8639.PNG",
+        "IMG_8640.PNG"
+      ],
+      "needs_review": false,
+      "review_reasons": [],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "盒马",
+      "product_name": "盒马 生冻去肠南美白虾仁",
+      "price_cny": 9.9,
+      "promo_note": null,
+      "package_net_amount": 150,
+      "package_net_unit": "g",
+      "package_spec_raw": "150g（约23-31粒）",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 206,
+      "protein_g": 9.6,
+      "carb_g": 0.8,
+      "fat_g": 0.8,
+      "saturated_fat_g": 0.2,
+      "trans_fat_g": null,
+      "sugar_g": 0,
+      "sodium_mg": 516,
+      "fiber_g": null,
+      "calcium_mg": null,
+      "ingredients_raw": "南美白对虾（≥86%）、水、食用盐、三聚磷酸钠、焦磷酸钠、焦磷酸二氢二钠",
+      "form_tags": [
+        "冷冻",
+        "去壳",
+        "手工去肠线",
+        "IQF单冻"
+      ],
+      "price_type": "regular",
+      "regular_price_cny": 9.9,
+      "membership_required": false
+    },
+    "enriched": {
+      "category": "正餐蛋白",
+      "edible_yield": 0.95,
+      "default_serving_label": "1袋",
+      "default_serving_amount": 150,
+      "has_added_sugar": false,
+      "risk_tags": [
+        "高嘌呤"
+      ],
+      "nutrition_basis": "as_sold",
+      "processing_level": 2,
+      "prep_effort": "cook"
+    }
+  },
+  {
+    "id": "hema-ecuador-shrimp-200g",
+    "meta": {
+      "source_images": [
+        "IMG_8641.PNG",
+        "IMG_8642.PNG"
+      ],
+      "needs_review": false,
+      "review_reasons": [],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "盒马",
+      "product_name": "盒马 单冻厄瓜多尔南美白对虾",
+      "price_cny": 9.9,
+      "promo_note": null,
+      "package_net_amount": 200,
+      "package_net_unit": "g",
+      "package_spec_raw": "200g（约10-13只）",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 345,
+      "protein_g": 20.3,
+      "carb_g": 0,
+      "fat_g": 0,
+      "saturated_fat_g": 0.2,
+      "trans_fat_g": null,
+      "sugar_g": 0,
+      "sodium_mg": 444,
+      "fiber_g": null,
+      "calcium_mg": null,
+      "ingredients_raw": "南美白对虾（≥98%）（养殖）、饮用水、食用盐、焦亚硫酸钠",
+      "form_tags": [
+        "冷冻",
+        "整虾",
+        "盐冻",
+        "无人工保水剂"
+      ],
+      "price_type": "regular",
+      "regular_price_cny": 9.9,
+      "membership_required": false
+    },
+    "enriched": {
+      "category": "正餐蛋白",
+      "edible_yield": 0.55,
+      "default_serving_label": "1袋",
+      "default_serving_amount": 200,
+      "has_added_sugar": false,
+      "risk_tags": [
+        "高嘌呤",
+        "含护色剂(焦亚硫酸钠)"
+      ],
+      "nutrition_basis": "edible",
+      "processing_level": 1,
+      "prep_effort": "cook"
+    }
+  },
+  {
+    "id": "hema-msc-cod-loin-200g",
+    "meta": {
+      "source_images": [
+        "IMG_8643.PNG",
+        "IMG_8644.PNG"
+      ],
+      "needs_review": false,
+      "review_reasons": [],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "盒马",
+      "product_name": "盒马 MSC认证 去骨去刺真鳕鱼颈背肉",
+      "price_cny": 39.9,
+      "promo_note": null,
+      "package_net_amount": 200,
+      "package_net_unit": "g",
+      "package_spec_raw": "200g",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 258,
+      "protein_g": 15.2,
+      "carb_g": 0,
+      "fat_g": 0,
+      "saturated_fat_g": 0,
+      "trans_fat_g": null,
+      "sugar_g": 0,
+      "sodium_mg": 122,
+      "fiber_g": null,
+      "calcium_mg": null,
+      "ingredients_raw": "大西洋真鳕鱼≥99%、水、食用盐≤0.1%。",
+      "form_tags": [
+        "冷冻",
+        "去骨去刺",
+        "深海捕捞",
+        "船冻"
+      ],
+      "price_type": "regular",
+      "regular_price_cny": 39.9,
+      "membership_required": false
+    },
+    "enriched": {
+      "category": "正餐蛋白",
+      "edible_yield": 0.95,
+      "default_serving_label": "1盒",
+      "default_serving_amount": 200,
+      "has_added_sugar": false,
+      "risk_tags": [],
+      "nutrition_basis": "as_sold",
+      "processing_level": 1,
+      "prep_effort": "cook"
+    }
+  },
+  {
+    "id": "hema-basa-fillet-600g",
+    "meta": {
+      "source_images": [
+        "IMG_8646.PNG",
+        "IMG_8647.PNG"
+      ],
+      "needs_review": false,
+      "review_reasons": [],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "盒马",
+      "product_name": "盒马 越南去皮去刺巴沙鱼柳",
+      "price_cny": 18.9,
+      "promo_note": null,
+      "package_net_amount": 600,
+      "package_net_unit": "g",
+      "package_spec_raw": "600g（2-3片）",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 187,
+      "protein_g": 8.2,
+      "carb_g": 1.3,
+      "fat_g": 0.7,
+      "saturated_fat_g": 0.3,
+      "trans_fat_g": null,
+      "sugar_g": 0,
+      "sodium_mg": 510,
+      "fiber_g": null,
+      "calcium_mg": null,
+      "ingredients_raw": "巴沙鱼柳（巴沙鱼≥80%、水、柠檬酸、焦磷酸钠、三聚磷酸钠）、水、食用盐",
+      "form_tags": [
+        "冷冻",
+        "鲜鱼加工",
+        "去皮",
+        "去骨去刺"
+      ],
+      "price_type": "regular",
+      "regular_price_cny": 18.9,
+      "membership_required": false
+    },
+    "enriched": {
+      "category": "正餐蛋白",
+      "edible_yield": 0.95,
+      "default_serving_label": "1份(150g)",
+      "default_serving_amount": 150,
+      "has_added_sugar": false,
+      "risk_tags": [],
+      "nutrition_basis": "as_sold",
+      "processing_level": 2,
+      "prep_effort": "cook"
+    }
+  },
+  {
+    "id": "hema-black-tiger-shrimp-250g",
+    "meta": {
+      "source_images": [
+        "IMG_8648.PNG",
+        "IMG_8649.PNG"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "缺少配料表，无法独立确认添加糖（按规范暂填 false）"
+      ],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "盒马",
+      "product_name": "盒马 高盐养殖泰国活冻黑虎虾",
+      "price_cny": 26.9,
+      "promo_note": null,
+      "package_net_amount": 250,
+      "package_net_unit": "g",
+      "package_spec_raw": "250g（约10-15只）",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 366,
+      "protein_g": 21.5,
+      "carb_g": 0,
+      "fat_g": 0,
+      "saturated_fat_g": 0.2,
+      "trans_fat_g": null,
+      "sugar_g": 0,
+      "sodium_mg": 131,
+      "fiber_g": null,
+      "calcium_mg": null,
+      "ingredients_raw": null,
+      "form_tags": [
+        "冷冻",
+        "整虾",
+        "高盐养殖",
+        "活冻"
+      ],
+      "price_type": "regular",
+      "regular_price_cny": 26.9,
+      "membership_required": false
+    },
+    "enriched": {
+      "category": "正餐蛋白",
+      "edible_yield": 0.55,
+      "default_serving_label": "1盒",
+      "default_serving_amount": 250,
+      "has_added_sugar": "unknown",
+      "risk_tags": [
+        "高嘌呤"
+      ],
+      "nutrition_basis": "edible",
+      "processing_level": 1,
+      "prep_effort": "cook"
+    }
+  },
+  {
+    "id": "hema-greek-yogurt-bowl-200g",
+    "meta": {
+      "source_images": [
+        "IMG_8650.PNG",
+        "IMG_8651.PNG"
+      ],
+      "needs_review": false,
+      "review_reasons": [],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "盒马",
+      "product_name": "盒马 零脂零乳糖希腊酸奶碗",
+      "price_cny": 8.5,
+      "promo_note": "X会员价¥8.5",
+      "package_net_amount": 200,
+      "package_net_unit": "g",
+      "package_spec_raw": "200g",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 238,
+      "protein_g": 10,
+      "carb_g": 4,
+      "fat_g": 0,
+      "saturated_fat_g": 0,
+      "trans_fat_g": null,
+      "sugar_g": 1.5,
+      "sodium_mg": 40,
+      "fiber_g": null,
+      "calcium_mg": 100,
+      "ingredients_raw": "生牛乳、唾液链球菌嗜热亚种、德氏乳杆菌保加利亚亚种、植物乳植杆菌、鼠李糖乳酪杆菌、动物双歧杆菌乳亚种、嗜酸乳杆菌。",
+      "form_tags": [
+        "冷藏",
+        "零脂",
+        "零乳糖",
+        "希腊酸奶"
+      ],
+      "price_type": "member",
+      "regular_price_cny": 8.5,
+      "membership_required": true
+    },
+    "enriched": {
+      "category": "奶制品",
+      "edible_yield": 1,
+      "default_serving_label": "1碗",
+      "default_serving_amount": 200,
+      "has_added_sugar": false,
+      "risk_tags": [],
+      "nutrition_basis": "as_sold",
+      "processing_level": 1,
+      "prep_effort": "ready"
+    }
+  },
+  {
+    "id": "hema-greek-yogurt-400g",
+    "meta": {
+      "source_images": [
+        "IMG_8652.PNG",
+        "IMG_8653.PNG"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "缺少配料表，无法独立确认添加糖（按规范暂填 false）"
+      ],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "盒马",
+      "product_name": "盒马 零脂零乳糖希腊酸奶",
+      "price_cny": 17.5,
+      "promo_note": "X会员价¥17.5",
+      "package_net_amount": 400,
+      "package_net_unit": "g",
+      "package_spec_raw": "100g*4",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 238,
+      "protein_g": 10,
+      "carb_g": 4,
+      "fat_g": 0,
+      "saturated_fat_g": 0,
+      "trans_fat_g": null,
+      "sugar_g": 2,
+      "sodium_mg": 45,
+      "fiber_g": null,
+      "calcium_mg": 110,
+      "ingredients_raw": null,
+      "form_tags": [
+        "冷藏",
+        "零脂",
+        "零乳糖",
+        "希腊酸奶"
+      ],
+      "price_type": "member",
+      "regular_price_cny": 17.5,
+      "membership_required": true
+    },
+    "enriched": {
+      "category": "奶制品",
+      "edible_yield": 1,
+      "default_serving_label": "1杯",
+      "default_serving_amount": 100,
+      "has_added_sugar": "unknown",
+      "risk_tags": [],
+      "nutrition_basis": "as_sold",
+      "processing_level": 1,
+      "prep_effort": "ready"
+    }
+  },
+  {
+    "id": "hema-xinjiang-yogurt-1000g",
+    "meta": {
+      "source_images": [
+        "IMG_8654.PNG",
+        "IMG_8655.PNG"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "缺少配料表，无法独立确认添加糖（按规范暂填 false）"
+      ],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "盒马",
+      "product_name": "盒马 新疆凝酪酸奶",
+      "price_cny": 19.9,
+      "promo_note": null,
+      "package_net_amount": 1000,
+      "package_net_unit": "g",
+      "package_spec_raw": "1kg",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 402,
+      "protein_g": 3.4,
+      "carb_g": 12.4,
+      "fat_g": 3.6,
+      "saturated_fat_g": 2.2,
+      "trans_fat_g": null,
+      "sugar_g": 11.4,
+      "sodium_mg": 58,
+      "fiber_g": null,
+      "calcium_mg": 100,
+      "ingredients_raw": null,
+      "form_tags": [
+        "冷藏",
+        "桶装",
+        "生牛乳发酵",
+        "新疆传统工艺"
+      ],
+      "price_type": "regular",
+      "regular_price_cny": 19.9,
+      "membership_required": false
+    },
+    "enriched": {
+      "category": "奶制品",
+      "edible_yield": 1,
+      "default_serving_label": "1碗(150g)",
+      "default_serving_amount": 150,
+      "has_added_sugar": "unknown",
+      "risk_tags": [],
+      "nutrition_basis": "as_sold",
+      "processing_level": 2,
+      "prep_effort": "ready"
+    }
+  },
+  {
+    "id": "hema-jianai-yogurt-300g",
+    "meta": {
+      "source_images": [
+        "IMG_8656.PNG",
+        "IMG_8657.PNG"
+      ],
+      "needs_review": false,
+      "review_reasons": [],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "盒马",
+      "product_name": "简爱 轻食酸奶 0% 蔗糖",
+      "price_cny": 9.9,
+      "promo_note": null,
+      "package_net_amount": 300,
+      "package_net_unit": "g",
+      "package_spec_raw": "300g",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 289,
+      "protein_g": 3.5,
+      "carb_g": 4.8,
+      "fat_g": 4,
+      "saturated_fat_g": null,
+      "trans_fat_g": null,
+      "sugar_g": null,
+      "sodium_mg": 54,
+      "fiber_g": null,
+      "calcium_mg": 105,
+      "ingredients_raw": "生牛乳（添加量≥99%）、乳脂乳球菌、乳酸乳球菌乳亚种、唾液链球菌嗜热亚种",
+      "form_tags": [
+        "冷藏",
+        "0蔗糖",
+        "0代糖",
+        "慢发酵"
+      ],
+      "price_type": "regular",
+      "regular_price_cny": 9.9,
+      "membership_required": false
+    },
+    "enriched": {
+      "category": "奶制品",
+      "edible_yield": 1,
+      "default_serving_label": "1盒",
+      "default_serving_amount": 300,
+      "has_added_sugar": false,
+      "risk_tags": [],
+      "nutrition_basis": "as_sold",
+      "processing_level": 1,
+      "prep_effort": "ready"
+    }
+  },
+  {
+    "id": "xiaoxiang-lechun-yogurt-270g",
+    "meta": {
+      "source_images": [
+        "IMG_8658.PNG",
+        "IMG_8659.PNG"
+      ],
+      "needs_review": false,
+      "review_reasons": [],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "小象超市",
+      "product_name": "乐纯0蔗糖8.1g蛋白冷萃干噎希腊酸奶",
+      "price_cny": 13.8,
+      "promo_note": "会员价¥13.8/组; 满169减15; 满129减10",
+      "package_net_amount": 270,
+      "package_net_unit": "g",
+      "package_spec_raw": "90g*3杯",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 510,
+      "protein_g": 8.1,
+      "carb_g": 5.6,
+      "fat_g": 7.5,
+      "saturated_fat_g": 3.9,
+      "trans_fat_g": null,
+      "sugar_g": 1,
+      "sodium_mg": 60,
+      "fiber_g": null,
+      "calcium_mg": 150,
+      "ingredients_raw": "生牛乳（≥96%）、干酪（≤3%）、德氏乳杆菌保加利亚亚种、唾液链球菌嗜热亚种、鼠李糖乳酪杆菌、动物双歧杆菌乳亚种",
+      "form_tags": [
+        "冷藏",
+        "0蔗糖",
+        "冷萃",
+        "希腊酸奶"
+      ],
+      "price_type": "member",
+      "regular_price_cny": 13.8,
+      "membership_required": true
+    },
+    "enriched": {
+      "category": "奶制品",
+      "edible_yield": 1,
+      "default_serving_label": "1杯",
+      "default_serving_amount": 90,
+      "has_added_sugar": false,
+      "risk_tags": [],
+      "nutrition_basis": "as_sold",
+      "processing_level": 1,
+      "prep_effort": "ready"
+    }
+  },
+  {
+    "id": "xiaoxiang-organic-yogurt-360g",
+    "meta": {
+      "source_images": [
+        "IMG_8660.PNG",
+        "IMG_8661.PNG"
+      ],
+      "needs_review": false,
+      "review_reasons": [],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "小象超市",
+      "product_name": "小象4.0g蛋白有机酸奶",
+      "price_cny": 8.9,
+      "promo_note": "限时秒杀; 每人最多享4件优惠价格; 换购鲜牛奶7折起; 满14.9可换购超值商品; 满169减15; 满129减10",
+      "package_net_amount": 360,
+      "package_net_unit": "g",
+      "package_spec_raw": "360g（120g*3）",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 323,
+      "protein_g": 4,
+      "carb_g": 5,
+      "fat_g": 4.6,
+      "saturated_fat_g": 3.5,
+      "trans_fat_g": null,
+      "sugar_g": 2,
+      "sodium_mg": 40,
+      "fiber_g": null,
+      "calcium_mg": 130,
+      "ingredients_raw": "有机生牛乳（添加量≥99%）、德氏乳杆菌保加利亚亚种、唾液链球菌嗜热亚种、乳脂乳球菌、乳酸乳球菌乳亚种",
+      "form_tags": [
+        "冷藏",
+        "有机",
+        "0乳糖",
+        "独立杯装"
+      ],
+      "price_type": "promo",
+      "regular_price_cny": null,
+      "membership_required": false
+    },
+    "enriched": {
+      "category": "奶制品",
+      "edible_yield": 1,
+      "default_serving_label": "1杯",
+      "default_serving_amount": 120,
+      "has_added_sugar": false,
+      "risk_tags": [],
+      "nutrition_basis": "as_sold",
+      "processing_level": 1,
+      "prep_effort": "ready"
+    }
+  },
+  {
+    "id": "xiaoxiang-rushi-yogurt-405g",
+    "meta": {
+      "source_images": [
+        "IMG_8662.PNG",
+        "IMG_8663.PNG"
+      ],
+      "needs_review": false,
+      "review_reasons": [],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "小象超市",
+      "product_name": "光明如实发酵乳",
+      "price_cny": 15.8,
+      "promo_note": "会员价¥15.8/组; 换购鲜牛奶7折起; 满169减15; 满129减10",
+      "package_net_amount": 405,
+      "package_net_unit": "g",
+      "package_spec_raw": "135g*3杯",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 344,
+      "protein_g": 4.2,
+      "carb_g": 5.6,
+      "fat_g": 4.8,
+      "saturated_fat_g": 3.4,
+      "trans_fat_g": null,
+      "sugar_g": 4,
+      "sodium_mg": 65,
+      "fiber_g": null,
+      "calcium_mg": 130,
+      "ingredients_raw": "生牛乳、德氏乳杆菌保加利亚亚种、唾液链球菌嗜热亚种、乳酸乳球菌乳亚种（双乙酰型）、长双歧杆菌长亚种BD3150（添加量：4×10<sup>5</sup>CFU/g）",
+      "form_tags": [
+        "冷藏",
+        "发酵乳",
+        "独立杯装"
+      ],
+      "price_type": "member",
+      "regular_price_cny": 15.8,
+      "membership_required": true
+    },
+    "enriched": {
+      "category": "奶制品",
+      "edible_yield": 1,
+      "default_serving_label": "1杯",
+      "default_serving_amount": 135,
+      "has_added_sugar": false,
+      "risk_tags": [],
+      "nutrition_basis": "as_sold",
+      "processing_level": 1,
+      "prep_effort": "ready"
+    }
+  },
+  {
+    "id": "sam-rushi-greek-yogurt-1350g",
+    "meta": {
+      "source_images": [
+        "IMG_8664.PNG",
+        "IMG_8665.PNG",
+        "IMG_8666.PNG"
+      ],
+      "needs_review": false,
+      "review_reasons": [],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "山姆",
+      "product_name": "光明 如实高蛋白希腊发酵乳",
+      "price_cny": 53.9,
+      "promo_note": null,
+      "package_net_amount": 1350,
+      "package_net_unit": "g",
+      "package_spec_raw": "135g×10",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 351,
+      "protein_g": 10,
+      "carb_g": 5.2,
+      "fat_g": 2.5,
+      "saturated_fat_g": 1.8,
+      "trans_fat_g": null,
+      "sugar_g": 2.5,
+      "sodium_mg": 55,
+      "fiber_g": null,
+      "calcium_mg": 140,
+      "ingredients_raw": "生牛乳、德氏乳杆菌保加利亚亚种、唾液链球菌嗜热亚种、长双歧杆菌长亚种BD3150（添加量：4×10⁵CFU/g）。",
+      "form_tags": [
+        "冷藏",
+        "希腊发酵乳",
+        "独立杯装"
+      ],
+      "price_type": "member",
+      "regular_price_cny": 53.9,
+      "membership_required": true
+    },
+    "enriched": {
+      "category": "奶制品",
+      "edible_yield": 1,
+      "default_serving_label": "1杯",
+      "default_serving_amount": 135,
+      "has_added_sugar": false,
+      "risk_tags": [],
+      "nutrition_basis": "as_sold",
+      "processing_level": 1,
+      "prep_effort": "ready"
+    }
+  },
+  {
+    "id": "sam-raw-mixed-nuts-1100g",
+    "meta": {
+      "source_images": [
+        "IMG_8667.PNG",
+        "IMG_8668.PNG"
+      ],
+      "needs_review": false,
+      "review_reasons": [],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "山姆",
+      "product_name": "Member's Mark原味烘烤混合坚果仁",
+      "price_cny": 105.9,
+      "promo_note": null,
+      "package_net_amount": 1100,
+      "package_net_unit": "g",
+      "package_spec_raw": "1.1千克",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 2647,
+      "protein_g": 17.7,
+      "carb_g": 26.8,
+      "fat_g": 51.1,
+      "saturated_fat_g": 7.6,
+      "trans_fat_g": null,
+      "sugar_g": 2.3,
+      "sodium_mg": 6,
+      "fiber_g": null,
+      "calcium_mg": null,
+      "ingredients_raw": "腰果仁，扁桃仁，碧根果仁，夏威夷果仁，开心果仁。（5种坚果果仁总添加量为100%）",
+      "form_tags": [
+        "常温",
+        "非油炸",
+        "纯烘烤",
+        "混合坚果"
+      ],
+      "price_type": "member",
+      "regular_price_cny": 105.9,
+      "membership_required": true
+    },
+    "enriched": {
+      "category": "零食",
+      "edible_yield": 1,
+      "default_serving_label": "1份(30g)",
+      "default_serving_amount": 30,
+      "has_added_sugar": false,
+      "risk_tags": [],
+      "nutrition_basis": "as_sold",
+      "processing_level": 1,
+      "prep_effort": "ready"
+    }
+  },
+  {
+    "id": "sam-sugarfree-sesame-650g",
+    "meta": {
+      "source_images": [
+        "IMG_8669.PNG",
+        "IMG_8670.PNG"
+      ],
+      "needs_review": false,
+      "review_reasons": [],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "山姆",
+      "product_name": "Member's Mark 无糖芝麻酥",
+      "price_cny": 49.9,
+      "promo_note": null,
+      "package_net_amount": 650,
+      "package_net_unit": "g",
+      "package_spec_raw": "650g",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 2441,
+      "protein_g": 20,
+      "carb_g": 33.9,
+      "fat_g": 41.2,
+      "saturated_fat_g": null,
+      "trans_fat_g": null,
+      "sugar_g": 0,
+      "sodium_mg": 91,
+      "fiber_g": null,
+      "calcium_mg": null,
+      "ingredients_raw": "黑芝麻仁82%，异麦芽酮糖醇17.9%，食用盐。",
+      "form_tags": [
+        "常温",
+        "无糖",
+        "慢火烘烤",
+        "酥质糖果"
+      ],
+      "price_type": "member",
+      "regular_price_cny": 49.9,
+      "membership_required": true
+    },
+    "enriched": {
+      "category": "零食",
+      "edible_yield": 1,
+      "default_serving_label": "1份(30g)",
+      "default_serving_amount": 30,
+      "has_added_sugar": false,
+      "risk_tags": [
+        "含代糖"
+      ],
+      "nutrition_basis": "as_sold",
+      "processing_level": 2,
+      "prep_effort": "ready"
+    }
+  },
+  {
+    "id": "sam-salted-mixed-nuts-1100g",
+    "meta": {
+      "source_images": [
+        "IMG_8673.PNG",
+        "IMG_8674.PNG"
+      ],
+      "needs_review": false,
+      "review_reasons": [],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "山姆",
+      "product_name": "Member's Mark 盐焗烤混合坚果仁",
+      "price_cny": 105.9,
+      "promo_note": null,
+      "package_net_amount": 1100,
+      "package_net_unit": "g",
+      "package_spec_raw": "1.1千克",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 2573,
+      "protein_g": 18,
+      "carb_g": 28.2,
+      "fat_g": 48.3,
+      "saturated_fat_g": 6.9,
+      "trans_fat_g": null,
+      "sugar_g": 4.3,
+      "sodium_mg": 227,
+      "fiber_g": null,
+      "calcium_mg": null,
+      "ingredients_raw": "腰果仁，扁桃仁，碧根果仁，夏威夷果仁，开心果仁，食用盐0.8%。（5种坚果果仁总添加量为99.2%）",
+      "form_tags": [
+        "常温",
+        "盐焗",
+        "非油炸",
+        "纯烘烤"
+      ],
+      "price_type": "member",
+      "regular_price_cny": 105.9,
+      "membership_required": true
+    },
+    "enriched": {
+      "category": "零食",
+      "edible_yield": 1,
+      "default_serving_label": "1份(30g)",
+      "default_serving_amount": 30,
+      "has_added_sugar": false,
+      "risk_tags": [],
+      "nutrition_basis": "as_sold",
+      "processing_level": 2,
+      "prep_effort": "ready"
+    }
+  },
+  {
+    "id": "sam-sweet-potato-600g",
+    "meta": {
+      "source_images": [
+        "IMG_8675.PNG",
+        "IMG_8676.PNG"
+      ],
+      "needs_review": false,
+      "review_reasons": [],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "山姆",
+      "product_name": "Member's Mark 红瑶蜜薯干",
+      "price_cny": 39.8,
+      "promo_note": null,
+      "package_net_amount": 600,
+      "package_net_unit": "g",
+      "package_spec_raw": "600克",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 1156,
+      "protein_g": 3,
+      "carb_g": 62.1,
+      "fat_g": 0,
+      "saturated_fat_g": null,
+      "trans_fat_g": null,
+      "sugar_g": null,
+      "sodium_mg": 119,
+      "fiber_g": 6.2,
+      "calcium_mg": null,
+      "ingredients_raw": "红瑶红薯（100%）",
+      "form_tags": [
+        "常温",
+        "薯干",
+        "开袋即食"
+      ],
+      "price_type": "member",
+      "regular_price_cny": 39.8,
+      "membership_required": true
+    },
+    "enriched": {
+      "category": "零食",
+      "edible_yield": 1,
+      "default_serving_label": "1份(30g)",
+      "default_serving_amount": 30,
+      "has_added_sugar": false,
+      "risk_tags": [],
+      "nutrition_basis": "as_sold",
+      "processing_level": 1,
+      "prep_effort": "ready"
+    }
+  },
+  {
+    "id": "sam-vicenzi-puff-840g",
+    "meta": {
+      "source_images": [
+        "IMG_8677.PNG",
+        "IMG_8678.PNG"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "混合口味分别标钠：橘子巧克力味310mg/100g、咖啡味320mg/100g；未标混合值，按单SKU保留一条，不取平均",
+        "缺失核心字段: sodium_mg"
+      ],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "山姆",
+      "product_name": "VICENZI意大利进口 意式黄油泡芙糕点（混合口味）",
+      "price_cny": 138.9,
+      "promo_note": null,
+      "package_net_amount": 840,
+      "package_net_unit": "g",
+      "package_spec_raw": "840克；橘子巧克力味、咖啡味",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 2278,
+      "protein_g": 5,
+      "carb_g": 55,
+      "fat_g": 34,
+      "saturated_fat_g": 16,
+      "trans_fat_g": null,
+      "sugar_g": 25,
+      "sodium_mg": null,
+      "fiber_g": null,
+      "calcium_mg": null,
+      "ingredients_raw": "【橘子巧克力味】：黄油泡芙糕点65%（小麦粉，黄油30.8%，白砂糖，食用盐，食用香精），橘子巧克力味夹心（混脂奶油）35%（白砂糖，植物油，巧克力20%（白砂糖，可可液块，可可粉，磷脂，食用香精），乳清粉，橘子粉2.86%，食用香料，麦芽糊精，榛子泥，食用香精）。【咖啡味】：黄油泡芙糕点65%（小麦粉，黄油30.8%，白砂糖，食用盐，食用香精），咖啡味夹心（混脂奶油）35%（白砂糖，植物油，食用玉米淀粉，乳清粉，咖啡粉5%，全脂乳粉，榛子泥，可可粉，食用小麦淀粉，磷脂，食用香精）。",
+      "form_tags": [
+        "常温",
+        "混合口味",
+        "酥皮",
+        "混脂奶油夹心"
+      ],
+      "price_type": "member",
+      "regular_price_cny": 138.9,
+      "membership_required": true
+    },
+    "enriched": {
+      "category": "零食",
+      "edible_yield": 1,
+      "default_serving_label": "1份(30g)",
+      "default_serving_amount": 30,
+      "has_added_sugar": true,
+      "risk_tags": [],
+      "nutrition_basis": "as_sold",
+      "processing_level": 3,
+      "prep_effort": "ready"
+    }
+  },
+  {
+    "id": "sam-mankattan-bun-744g",
+    "meta": {
+      "source_images": [
+        "IMG_8680.PNG",
+        "IMG_8681.PNG"
+      ],
+      "needs_review": false,
+      "review_reasons": [],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "山姆",
+      "product_name": "曼可顿 高蛋白蜂蜜谷物餐包",
+      "price_cny": 29.9,
+      "promo_note": null,
+      "package_net_amount": 744,
+      "package_net_unit": "g",
+      "package_spec_raw": "744g",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 1182,
+      "protein_g": 14.2,
+      "carb_g": 38.7,
+      "fat_g": 7,
+      "saturated_fat_g": 3.2,
+      "trans_fat_g": 0,
+      "sugar_g": 6.6,
+      "sodium_mg": 248,
+      "fiber_g": 3,
+      "calcium_mg": null,
+      "ingredients_raw": "小麦粉、水、全麦粉、龙眼蜂蜜（≥7%）、谷朊粉、黄油（≥4%）、巴氏杀菌全蛋液、鲜酵母、水磨大米粉、熟制亚麻籽（≥1.5%）、烘焙食品预拌粉（麦芽粉、小麦粉）、奇亚籽（≥0.7%）、紫苏籽（≥0.3%）、乳清发酵粉调味料（食用葡萄糖、乳清粉、酵母抽提物、麦芽糊精）、食用盐。",
+      "form_tags": [
+        "常温",
+        "软式面包",
+        "含全麦粉",
+        "含三种籽"
+      ],
+      "price_type": "member",
+      "regular_price_cny": 29.9,
+      "membership_required": true
+    },
+    "enriched": {
+      "category": "主食",
+      "edible_yield": 1,
+      "default_serving_label": "1份(50g)",
+      "default_serving_amount": 50,
+      "has_added_sugar": true,
+      "risk_tags": [],
+      "nutrition_basis": "as_sold",
+      "processing_level": 2,
+      "prep_effort": "ready"
+    }
+  },
+  {
+    "id": "sam-garlic-shrimp-chips-300g",
+    "meta": {
+      "source_images": [
+        "IMG_8682.PNG",
+        "IMG_8683.PNG"
+      ],
+      "needs_review": false,
+      "review_reasons": [],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "山姆",
+      "product_name": "FINUTE 蒜味虾片（膨化食品）",
+      "price_cny": 29.8,
+      "promo_note": null,
+      "package_net_amount": 300,
+      "package_net_unit": "g",
+      "package_spec_raw": "300g",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 2299,
+      "protein_g": 1.6,
+      "carb_g": 61.4,
+      "fat_g": 33.2,
+      "saturated_fat_g": null,
+      "trans_fat_g": 0,
+      "sugar_g": 8.3,
+      "sodium_mg": 936,
+      "fiber_g": null,
+      "calcium_mg": null,
+      "ingredients_raw": "食用木薯淀粉，植物油，虾肉13.47%，白砂糖，黄油大蒜味固体复合调味料4.26%（大蒜粉，食用玉米淀粉，乳清粉，黄油，食用香精，白砂糖，食用盐，欧芹碎，洋葱粉），鸡蛋，食用盐。",
+      "form_tags": [
+        "常温",
+        "膨化食品",
+        "蒜味",
+        "含虾肉"
+      ],
+      "price_type": "member",
+      "regular_price_cny": 29.8,
+      "membership_required": true
+    },
+    "enriched": {
+      "category": "零食",
+      "edible_yield": 1,
+      "default_serving_label": "1小份(30g)",
+      "default_serving_amount": 30,
+      "has_added_sugar": true,
+      "risk_tags": [],
+      "nutrition_basis": "as_sold",
+      "processing_level": 3,
+      "prep_effort": "ready"
+    }
+  },
+  {
+    "id": "sam-hazelnut-wafer-1350g",
+    "meta": {
+      "source_images": [
+        "IMG_8684.PNG",
+        "IMG_8685.PNG"
+      ],
+      "needs_review": false,
+      "review_reasons": [],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "山姆",
+      "product_name": "Member's Mark 榛子味威化饼干",
+      "price_cny": 69.8,
+      "promo_note": null,
+      "package_net_amount": 1350,
+      "package_net_unit": "g",
+      "package_spec_raw": "1.35kg（45g*30）",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 2184,
+      "protein_g": 5.6,
+      "carb_g": 62.2,
+      "fat_g": 27.2,
+      "saturated_fat_g": null,
+      "trans_fat_g": null,
+      "sugar_g": null,
+      "sodium_mg": 112,
+      "fiber_g": null,
+      "calcium_mg": null,
+      "ingredients_raw": "榛子味夹心78%（椰子油，葡萄糖浆，白砂糖，榛子仁，低脂可可粉，食用葡萄糖，脱脂乳粉，乳清粉，大麦麦芽粉，大豆磷脂，食用香精），小麦粉，椰子油，大豆磷脂，碳酸氢钠，焦磷酸二氢二钠，食用盐。",
+      "form_tags": [
+        "常温",
+        "榛子味夹心",
+        "多层威化"
+      ],
+      "price_type": "member",
+      "regular_price_cny": 69.8,
+      "membership_required": true
+    },
+    "enriched": {
+      "category": "零食",
+      "edible_yield": 1,
+      "default_serving_label": "1小包",
+      "default_serving_amount": 45,
+      "has_added_sugar": true,
+      "risk_tags": [],
+      "nutrition_basis": "as_sold",
+      "processing_level": 3,
+      "prep_effort": "ready"
+    }
+  },
+  {
+    "id": "sam-coconut-roll-400g",
+    "meta": {
+      "source_images": [
+        "IMG_8686.PNG",
+        "IMG_8687.PNG"
+      ],
+      "needs_review": false,
+      "review_reasons": [],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "山姆",
+      "product_name": "Member's Mark 泰国进口 椰香脆卷（糕点）",
+      "price_cny": 39.8,
+      "promo_note": null,
+      "package_net_amount": 400,
+      "package_net_unit": "g",
+      "package_spec_raw": "400克",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 2071,
+      "protein_g": 2.6,
+      "carb_g": 72.4,
+      "fat_g": 21.5,
+      "saturated_fat_g": null,
+      "trans_fat_g": null,
+      "sugar_g": null,
+      "sodium_mg": 219,
+      "fiber_g": null,
+      "calcium_mg": null,
+      "ingredients_raw": "椰浆（≥50%），木薯粉，白砂糖，鸡蛋，黑芝麻，食用盐。",
+      "form_tags": [
+        "常温",
+        "椰香脆卷",
+        "糕点",
+        "椰浆≥50%"
+      ],
+      "price_type": "member",
+      "regular_price_cny": 39.8,
+      "membership_required": true
+    },
+    "enriched": {
+      "category": "零食",
+      "edible_yield": 1,
+      "default_serving_label": "1份(30g)",
+      "default_serving_amount": 30,
+      "has_added_sugar": true,
+      "risk_tags": [],
+      "nutrition_basis": "as_sold",
+      "processing_level": 3,
+      "prep_effort": "ready"
+    }
+  },
+  {
+    "id": "sam-tyson-crispy-chicken-2000g",
+    "meta": {
+      "source_images": [
+        "IMG_8688.PNG",
+        "IMG_8689.PNG"
+      ],
+      "needs_review": false,
+      "review_reasons": [],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "山姆",
+      "product_name": "泰森（Tyson） 鲜嫩脆皮鸡块",
+      "price_cny": 39.9,
+      "promo_note": "活动前：¥47.9; 已省8元",
+      "package_net_amount": 2000,
+      "package_net_unit": "g",
+      "package_spec_raw": "2kg",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 854,
+      "protein_g": 12.5,
+      "carb_g": 10.5,
+      "fat_g": 12.5,
+      "saturated_fat_g": null,
+      "trans_fat_g": null,
+      "sugar_g": null,
+      "sodium_mg": 565,
+      "fiber_g": null,
+      "calcium_mg": null,
+      "ingredients_raw": "鸡胸肉，水，浓浆粉（玉米粉，小麦粉，淀粉，食用盐，乳清粉，氧化淀粉，焦磷酸二氢二钠，碳酸氢钠，香辛料），鸡皮，植物油，裹粉（小麦粉，食用盐，氧化淀粉，焦磷酸二氢二钠，植物油，碳酸氢钠，香辛料），淀粉，乙酰化二淀粉磷酸酯，食用盐，谷氨酸钠，三聚磷酸钠，淡浆粉（小麦粉，玉米粉，淀粉，食用盐，焦磷酸二氢二钠，碳酸氢钠）。",
+      "form_tags": [
+        "冷冻",
+        "裹面",
+        "脆皮鸡块",
+        "非即食"
+      ],
+      "price_type": "promo",
+      "regular_price_cny": 47.9,
+      "membership_required": true
+    },
+    "enriched": {
+      "category": "正餐蛋白",
+      "edible_yield": 1,
+      "default_serving_label": "1份(150g)",
+      "default_serving_amount": 150,
+      "has_added_sugar": false,
+      "risk_tags": [],
+      "nutrition_basis": "as_sold",
+      "processing_level": 3,
+      "prep_effort": "quick"
+    }
+  },
+  {
+    "id": "sam-swift-beef-bake-840g",
+    "meta": {
+      "source_images": [
+        "IMG_8690.PNG",
+        "IMG_8691.PNG"
+      ],
+      "needs_review": false,
+      "review_reasons": [],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "山姆",
+      "product_name": "Swift 芝士牛肉卷",
+      "price_cny": 65.9,
+      "promo_note": null,
+      "package_net_amount": 840,
+      "package_net_unit": "g",
+      "package_spec_raw": "840g（280g*3）",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 923,
+      "protein_g": 14.9,
+      "carb_g": 19.6,
+      "fat_g": 9.1,
+      "saturated_fat_g": null,
+      "trans_fat_g": 0,
+      "sugar_g": null,
+      "sodium_mg": 535,
+      "fiber_g": null,
+      "calcium_mg": null,
+      "ingredients_raw": "牛肉（≥23%）、小麦粉（≥21%）、马苏里拉干酪（≥21%）、饮用水、复合调味酱（含焦糖色）、甜椒、香葱、洋葱、动物黄油（巴氏杀菌稀奶油）、冰鸡全蛋、水解胶原蛋白、帕马森干酪碎（≥0.41%）、大豆油（非转基因）、白砂糖、食用盐、复合调味料、谷朊粉、半干酵母（酵母、山梨醇酐单硬脂酸酯）、复配增稠剂（海藻酸钠、氯化钾、魔芋粉、麦芽糊精）、三聚磷酸钠、焦磷酸钠、六偏磷酸钠、维生素C。",
+      "form_tags": [
+        "冷冻",
+        "速冻面米食品",
+        "含芝士",
+        "非即食"
+      ],
+      "price_type": "member",
+      "regular_price_cny": 65.9,
+      "membership_required": true
+    },
+    "enriched": {
+      "category": "主食",
+      "edible_yield": 1,
+      "default_serving_label": "1卷",
+      "default_serving_amount": 280,
+      "has_added_sugar": true,
+      "risk_tags": [],
+      "nutrition_basis": "as_sold",
+      "processing_level": 3,
+      "prep_effort": "quick"
+    }
+  },
+  {
+    "id": "sam-blackpork-luncheon-720g",
+    "meta": {
+      "source_images": [
+        "IMG_8692.PNG",
+        "IMG_8693.PNG"
+      ],
+      "needs_review": false,
+      "review_reasons": [],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "山姆",
+      "product_name": "Member's Mark 黑猪午餐肉",
+      "price_cny": 59.9,
+      "promo_note": null,
+      "package_net_amount": 720,
+      "package_net_unit": "g",
+      "package_spec_raw": "720克（60克x12）",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 965,
+      "protein_g": 16.9,
+      "carb_g": 6.8,
+      "fat_g": 15.2,
+      "saturated_fat_g": 6.7,
+      "trans_fat_g": null,
+      "sugar_g": 2.4,
+      "sodium_mg": 495,
+      "fiber_g": null,
+      "calcium_mg": null,
+      "ingredients_raw": "黑猪肉（添加量≥90%）、复合调味料、食用盐、香辛料、生活饮用水、发酵菌种（小牛动物球菌、肉葡萄球菌）（杀菌型）",
+      "form_tags": [
+        "常温",
+        "罐头食品",
+        "开袋即食",
+        "黑猪肉"
+      ],
+      "price_type": "member",
+      "regular_price_cny": 59.9,
+      "membership_required": true
+    },
+    "enriched": {
+      "category": "正餐蛋白",
+      "edible_yield": 1,
+      "default_serving_label": "1片",
+      "default_serving_amount": 60,
+      "has_added_sugar": false,
+      "risk_tags": [],
+      "nutrition_basis": "as_sold",
+      "processing_level": 3,
+      "prep_effort": "ready"
+    }
+  },
+  {
+    "id": "hema-veggie-rice-cracker-118g",
+    "meta": {
+      "source_images": [
+        "IMG_8694.PNG",
+        "IMG_8695.PNG"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "缺少配料表，无法独立确认添加糖（按规范暂填 false）"
+      ],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "盒马",
+      "product_name": "盒马 十蔬米饼清新黄瓜味",
+      "price_cny": 12.8,
+      "promo_note": null,
+      "package_net_amount": 118,
+      "package_net_unit": "g",
+      "package_spec_raw": "118g",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 2039,
+      "protein_g": 8.9,
+      "carb_g": 63.8,
+      "fat_g": 21,
+      "saturated_fat_g": 10.3,
+      "trans_fat_g": 0,
+      "sugar_g": 5.5,
+      "sodium_mg": 433,
+      "fiber_g": 3.3,
+      "calcium_mg": null,
+      "ingredients_raw": null,
+      "form_tags": [
+        "非油炸",
+        "黄瓜味",
+        "蔬菜添加量≥30%"
+      ],
+      "price_type": "regular",
+      "regular_price_cny": 12.8,
+      "membership_required": false
+    },
+    "enriched": {
+      "category": "零食",
+      "edible_yield": 1,
+      "default_serving_label": "1小份(30g)",
+      "default_serving_amount": 30,
+      "has_added_sugar": "unknown",
+      "risk_tags": [],
+      "nutrition_basis": "as_sold",
+      "processing_level": 2,
+      "prep_effort": "ready"
+    }
+  },
+  {
+    "id": "hema-beef-jerky-sticks-108g",
+    "meta": {
+      "source_images": [
+        "IMG_8696.PNG",
+        "IMG_8697.PNG"
+      ],
+      "needs_review": false,
+      "review_reasons": [],
+      "captured_at": "2026-12-08",
+      "source": "platform"
+    },
+    "raw": {
+      "platform": "盒马",
+      "product_name": "盒马 高蛋白手指牛肉条",
+      "price_cny": 29.9,
+      "promo_note": null,
+      "package_net_amount": 108,
+      "package_net_unit": "g",
+      "package_spec_raw": "108g",
+      "basis_amount": 100,
+      "basis_unit": "g",
+      "energy_kj": 1439,
+      "protein_g": 31,
+      "carb_g": 42.1,
+      "fat_g": 5.3,
+      "saturated_fat_g": 1.6,
+      "trans_fat_g": null,
+      "sugar_g": 18.9,
+      "sodium_mg": 1730,
+      "fiber_g": null,
+      "calcium_mg": null,
+      "ingredients_raw": "牛肉（≥70%）、白砂糖、复合调味料、大豆油、食用盐、味精、香辛料、甘油、食用香精香料。",
+      "form_tags": [
+        "原切牛肉",
+        "明火炒制",
+        "慢烘",
+        "原味"
+      ],
+      "price_type": "regular",
+      "regular_price_cny": 29.9,
+      "membership_required": false
+    },
+    "enriched": {
+      "category": "零食",
+      "edible_yield": 1,
+      "default_serving_label": "1小份(30g)",
+      "default_serving_amount": 30,
+      "has_added_sugar": true,
+      "risk_tags": [],
+      "nutrition_basis": "as_sold",
+      "processing_level": 3,
+      "prep_effort": "ready"
+    }
+  }
+]
